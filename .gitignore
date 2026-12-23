@@ -1,0 +1,18 @@
+# API keys
+.env
+config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Local history
+logs/
+
+# macOS
+.DS_Store
